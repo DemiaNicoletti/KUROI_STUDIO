@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.aistudio/
+public/assets/aistudio/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/icons/
+*.AppImage
+*.deb
